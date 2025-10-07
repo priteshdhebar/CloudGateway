@@ -1,0 +1,10 @@
+configserver:
+  name: Docker Consul Service
+  status: Connected to Consul Server running in Docker
+
+jhipster:
+  security:
+    authentication:
+      jwt:
+        # secret key which should be base64 encoded and changed in production
+        base64-secret: NjBhZDFlYjIwZmNjNTQ4MjE4YjBhMmM5YmQ0N2Y2ZWVlNzRhMmI1NjAxNGFiNDRiN2Y4MDZjMjU2YTBhNjcxY2E3ODgwYTcyZGI4OTgzNGQ1MzViNTJhNDY0MTk2ODJmYTViMzMxYWUxMTZjYjM2YjliYTY1ZTA0NDhlOWVmNjg=
